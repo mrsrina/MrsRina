@@ -1,1 +1,3 @@
-... a gente cansa de se doar pelos outros... mas nunca cansarei de me doar por Deus.
+Mesmo que muitas vezes duvidaram de minha fé, mesmo que muitas vezes julgaram minhas conquistas, mesmo que muitas vezes marcaram me como qualquer um, mesmo que confundiram me qualquer uma, das vezes que me humilhei por o amor e pelo reconhecimento; mesmo depois disso tudo, Deus tornou me digna das minhas Obras, tornou me realizadora de seus pensamentos do Pleroma.
+
+E tudo que é lindo fiz por Ele, e tudo de lindo sairá dEle.
